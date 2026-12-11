@@ -1,0 +1,6 @@
+Default example: Leonardo DiCaprio, Cannes 2019. Photo by Georges Biard.
+Original photo and adapted photo/mesh results: CC BY-SA 3.0.
+Source: https://commons.wikimedia.org/wiki/File:Leonardo_Dicaprio_Cannes_2019.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Resized; CPU depth estimation; optional synthesized background and source-preserving mesh.
+No endorsement is implied.

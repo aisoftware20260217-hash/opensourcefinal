@@ -1,0 +1,4 @@
+# Install PyTorch separately from its official CPU index; see README.md.
+numpy
+opencv-python-headless
+pillow

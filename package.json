@@ -1,0 +1,8 @@
+{
+  "name": "photo2-5d-local",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/geometry.test.mjs && node tests/camera-safety.test.mjs"
+  }
+}

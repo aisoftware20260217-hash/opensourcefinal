@@ -1,0 +1,13 @@
+.venv*/
+__pycache__/
+*.pyc
+node_modules/
+/vendor
+/checkpoints
+outputs/
+reports/
+dist/
+inputs/
+.env
+.env.*
+*.part
